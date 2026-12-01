@@ -1,7 +1,7 @@
 {
   "$schema": "http://desirecore/schemas/agent.json",
   "name": "独立站优化专员",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "requiredClientVersion": "10.0.203",
   "description": "站点信息架构、可见内容及询盘路径审阅。需用户配置模型及对应账号/服务，费用另计；不可用时仅交付范围受限资料。",
   "author": "DesireCore contributors",
